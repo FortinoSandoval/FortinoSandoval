@@ -1,1 +1,1 @@
- Developer focused on building systems 🧠 💻 🤓
+Building focused on survive 🧠 💻 🤓
